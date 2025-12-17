@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "DhiVahan",
+    "slug": "dhivahan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    
+    "userInterfaceStyle": "light",
+    
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      
+      "package": "com.anonymous.dhivahan"
+    },
+    
+    "extra": {
+      "eas": {
+        "projectId": "b48842b3-efbd-4d7b-8b1d-8fe3e0c13e4a"
+      }
+    }
+  }
+}
